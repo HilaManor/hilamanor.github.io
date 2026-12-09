@@ -33,7 +33,7 @@
     <!--<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>-->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js" integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+" crossorigin="anonymous"></script>
 
-  <div id="main" data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="0" >
+  <div id="main">
 	<!-- Navbar -->
     <nav class="navbar sticky-top navbar-expand-md navbar-light bg-light shadow poppins-medium" id="navbar">
         <div class="container-xl">
@@ -48,7 +48,7 @@
                     <li class="nav-item p-home"><a class="nav-link" href="#home">Home</a></li>
                     <li class="nav-item p-publications"><a class="nav-link" href="#publications">Publications</a></li>
                     <!-- <li class="nav-item p-projects"><a class="nav-link" href="#projects">Projects</a></li> -->
-                    <li class="nav-item p-teaching"><a class="nav-link" href="#teaching">Teaching</a></li>
+                    <li class="nav-item p-other"><a class="nav-link" href="#other">Other Activities</a></li>
                 </ul>
             </div>
         </div>
@@ -103,7 +103,67 @@
         <h5 class="scetion-title text-center p-publications poppins-medium">Publications</h5>
 
         <div class="container-md" style="max-width: 1100px;">
-            <div class="card mb-3 shadow">
+            <div class="card mb-3 shadow publication-card">
+                <div class="publication-media">
+                    <img src="assets/inspiration-sliders.jpg" width="2300" height="1417" alt="A bag edited with varying inspiration magnitude and scale, using a backpack as the reference.">
+                </div>
+                <div class="card-body">
+                    <div class="row open-sans-300">
+                        <div class="col"><h5 class="card-title">
+                            <a href="https://arxiv.org/abs/2612.11002" class="link-dark link-offset-1 link-underline-opacity-10 link-underline-opacity-100-hover">
+                                Inspiration Sliders: Exploring Inspiration with Training-Free Image Editing
+                            </a>
+                        </h5></div>
+                        <div class="col-auto"><h5>
+                            <a href="https://hilamanor.github.io/InspirationSliders/" aria-label="Inspiration Sliders project page"><i class="fa fa-external-link fa-lg" aria-hidden="true"></i></a>
+                            &nbsp;
+                            <a href="https://github.com/hilamanor/InspirationSliders" aria-label="Inspiration Sliders code"><i class="fa fa-github fa-lg" aria-hidden="true"></i></a>
+                            &nbsp;
+                            <a class="link-underline link-underline-opacity-0" href="https://huggingface.co/spaces/hilamanor/InspirationSliders" aria-label="Inspiration Sliders demo">🤗</a>
+                        </h5></div>
+                    </div>
+                    <h6 class="card-subtitle mb-2 text-muted">
+                        <b>Hila Manor*</b>,
+                        <a href="https://matankleiner.github.io/" target="_blank" class="text-muted">Matan Kleiner</a>*,
+                        <a href="https://tomer.net.technion.ac.il/" target="_blank" class="text-muted">Tomer Michaeli</a>
+                    </h6>
+                    <p class="card-text">
+                        We present a training-free method for exploring how a single image can inspire many different edits to another. Two complementary controls adjust the scale and magnitude of the reference’s influence, enabling changes from subtle visual details to substantial transformations.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card mb-3 shadow publication-card">
+                <div class="publication-media">
+                    <img src="assets/explainability-illusion.jpg" width="1200" height="616" alt="Elephant and cat input/map pairs stacked beside the explainability regimes diagram.">
+                </div>
+                <div class="card-body">
+                    <div class="row open-sans-300">
+                        <div class="col"><h5 class="card-title">
+                            <a href="https://arxiv.org/abs/2610.25289" class="link-dark link-offset-1 link-underline-opacity-10 link-underline-opacity-100-hover">
+                                The Explainability Illusion: Must ViTs Exhibit Patch-Decoding Interpretability?
+                            </a>
+                        </h5></div>
+                        <div class="col-auto"><h5>
+                            <a href="https://ronensc.github.io/Explainability-Illusion/" aria-label="The Explainability Illusion project page"><i class="fa fa-external-link fa-lg" aria-hidden="true"></i></a>
+                            &nbsp;
+                            <a href="https://github.com/ronensc/Explainability-Illusion" aria-label="The Explainability Illusion code"><i class="fa fa-github fa-lg" aria-hidden="true"></i></a>
+                        </h5></div>
+                    </div>
+                    <h6 class="card-subtitle mb-2 text-muted">
+                        Ronen Schaffer*, <b>Hila Manor*</b>,
+                        <a href="https://tomer.net.technion.ac.il/" target="_blank" class="text-muted">Tomer Michaeli</a>
+                    </h6>
+                    <p class="card-text">
+                        We show that decoding patch tokens in vision transformers does not reliably provide insight into a model's explainability: it can produce maps that align with image semantics, invert them, or show no correlation. Instead, patch-decoding explainability depends on the problem and optimization landscape.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card mb-3 shadow publication-card">
+                <div class="publication-media">
+                    <img src="assets/lorweb.jpg" width="1239" height="873" alt="Visual analogies transferring armor and clay-toy styles to new subjects.">
+                </div>
                 <div class="card-body">
                     <div class="row open-sans-300">
                         <div class="col"><h5 class="card-title">
@@ -117,7 +177,6 @@
                             <a href="https://github.com/NVlabs/LoRWeB/"><i class="fa fa-github fa-lg" aria-hidden="true"></i></a>
 			                &nbsp;
                             <span class="badge bg-primary">ECCV 2026</span></h5>
-                        </h5>
                         </div>
 
                     </div>
@@ -129,16 +188,17 @@
                         <a href="https://chechiklab.biu.ac.il/~gal/" target="_blank" class="text-muted">Gal Chechik</a>
                     </h6>
                     <p class="card-text">
-                        We present LoRWeB (LoRA Weight Basis), a novel modular framework for dynamically mixing low-rank adapters (LoRAs).
-                        We use LoRWeB for visual analogy learning: Given an input pair of example "before" and "after" images (a and a'), we want to edit a new image (b) in a similar manner, and apply the same visual transformation (to produce b'). 
+                        LoRWeB (LoRA Weight Basis) is a novel modular framework for dynamically mixing low-rank adapters. 
+                        In image analogies, we use LoRWeB to transfer visual transformations from example before-and-after images to new inputs.
                         Rather than using a single fixed adapter, we learn a basis of LoRAs and a lightweight encoder that selects and weighs these basis LoRAs and constructs an edit LoRA. 
-                        This enables better generalization to unseen visual transformations, achieving state-of-the-art performance on visual analogy tasks without requiring test-time optimization.
                     </p>
                 </div>
-                <img src="assets/lorweb.jpg" class="card-img-bottom" style="padding-left: 7rem; padding-right: 7rem;" alt="">
             </div>
 
-            <div class="card mb-3 shadow">
+            <div class="card mb-3 shadow publication-card">
+                <div class="publication-media">
+                    <img src="assets/turboddcm.jpg" width="1200" height="668" alt="Original images compared with DDCM, DiffC, and Turbo-DDCM reconstructions.">
+                </div>
                 <div class="card-body">
                     <div class="row open-sans-300">
                         <div class="col"><h5 class="card-title">
@@ -150,11 +210,10 @@
                             <a href="https://amitvaisman.github.io/turbo_ddcm/"><i class="fa fa-external-link fa-lg" aria-hidden="true"></i></a>
                             &nbsp;
                             <a href="https://github.com/AmitVaisman/Turbo-DDCM/"><i class="fa fa-github fa-lg" aria-hidden="true"></i></a>
-			                <!-- &nbsp; -->
-                            <!-- <a class="link-underline link-underline-opacity-0" href="https://huggingface.co/spaces/DDCM/DDCM-Compressed-Image-Generation">🤗</a> -->
+			                &nbsp;
+                            <a class="link-underline link-underline-opacity-0" href="https://huggingface.co/spaces/DDCM/DDCM-Compressed-Image-Generation">🤗</a>
 			                &nbsp;
                             <span class="badge bg-primary">ICLR 2026</span></h5>
-                        </h5>
                         </div>
 
                     </div>
@@ -166,14 +225,15 @@
                         <a href="https://tomer.net.technion.ac.il/" target="_blank" class="text-muted">Tomer Michaeli</a>
                     </h6>
                     <p class="card-text">
-                        Turbo-DDCM (Turbo Denoising Diffusion Codebook Models) is an efficient zero-shot diffusion-based image compression method that extends DDCM and runs substantially faster than existing methods, while maintaining performance that is on par with the state-of-the-art techniques.
-                        We also introduce two flexible variants of Turbo-DDCM, a priority-aware variant that prioritizes user-specified regions and a distortion-controlled variant that compresses an image based on a target PSNR rather than a target BPP. 
+                        Turbo-DDCM accelerates DDCM, yield the fastest zero-shot compression method  while maintaining comparable performance to SotA methods. Its flexible variants prioritize user-selected regions or compress images to a target reconstruction quality.
                     </p>
                 </div>
-                <img src="assets/turboddcm.jpg" class="card-img-bottom" style="padding-left: 7rem; padding-right: 7rem;" alt="">
             </div>
 
-            <div class="card mb-3 shadow">
+            <div class="card mb-3 shadow publication-card">
+                <div class="publication-media">
+                    <img src="assets/ddcm.png" width="842" height="878" alt="Four DDCM compression and generation examples arranged in a two-by-two grid.">
+                </div>
                 <div class="card-body">
                     <div class="row open-sans-300">
                         <div class="col"><h5 class="card-title">
@@ -187,20 +247,22 @@
                             <a class="link-underline link-underline-opacity-0" href="https://huggingface.co/spaces/DDCM/DDCM-Compressed-Image-Generation">🤗</a>
 			                &nbsp;
                             <span class="badge bg-primary">ICML 2025</span></h5>
-                        </h5>
                         </div>
                     </div>
                     <h6 class="card-subtitle mb-2 text-muted">
                         <a href="https://ohayonguy.github.io/" target="_blank" class="text-muted"> Guy Ohayon</a>*, 
                         <b>Hila Manor*</b>, <a href="https://elad.cs.technion.ac.il/" target="_blank" class="text-muted">Michael Elad</a>, <a href="https://tomer.net.technion.ac.il/" target="_blank" class="text-muted">Tomer Michaeli</a></h6>
                     <p class="card-text">
-                        Denoising Diffusion Codebook Models (DDCM) is a novel (and simple) generative approach based on any Denoising Diffusion Model (DDM), that is able to produce high-quality image samples along with their losslessly compressed bit-stream representations. DDCM can easily be utilized for perceptual image compression, as well as for solving a variety of compressed conditional generation tasks such as text-conditional image generation and image restoration, where each generated sample is accompanied by a compressed bit-stream.
+                        Denoising Diffusion Codebook Models (DDCM) is a novel generative approach, able to generate high-quality images together with losslessly compressed bitstreams using any pretrained diffusion models.
+                        DDCM can easily support perceptual image compression, as well as solving a variety of compressed conditional generation tasks such as text-conditioned generation, and image restoration.
                     </p>
                 </div>
-                <img src="assets/ddcm.png" class="card-img-bottom" style="padding-left: 7rem; padding-right: 7rem;" alt="">
             </div>
 
-            <div class="card mb-3 shadow">
+            <div class="card mb-3 shadow publication-card">
+                <div class="publication-media">
+                    <img src="assets/diffmem.svg" width="1321" height="428" alt="Probability and score flow trajectories illustrating diffusion model memorization.">
+                </div>
                 <div class="card-body">
                     <div class="row open-sans-300">
                         <div class="col"><h5 class="card-title">
@@ -210,7 +272,6 @@
                         </h5></div>
                         <div class="col-auto"><h5>
                             <span class="badge bg-primary">ICML 2025</span></h5>
-                        </h5>
                         </div>
                     </div>
                     <h6 class="card-subtitle mb-2 text-muted">
@@ -222,14 +283,15 @@
                         <a href="https://soudry.github.io/" target="_blank" class="text-muted">Daniel Soudry</a>
                     </h6>
                     <p class="card-text">
-                        We study the score flow and the probability flow of diffusion models, and show that for simple datasets and using shallow ReLU neural denoisers both flows follow similar trajectories, converging to a training point or a sum of training points. However, early stopping by the scheduler allows probability flow to reach more general manifold points.
-                        This reflects the tendency of diffusion models to both memorize training samples and generate novel points that combine aspects of multiple samples, motivating our study of such behavior in simplified settings.
+                        We study memorization in diffusion models using shallow ReLU denoisers. For simple datasets, score and probability flows converge to training points or their sums, while early stopping allows probability flow to reach more general manifold points.
                     </p>
                 </div>
-                <img src="assets/diffmem.svg" class="card-img-bottom" style="padding-left: 7rem; padding-right: 7rem; max-height: 200px;" alt="">
             </div>
 
-            <div class="card mb-3 shadow">
+            <div class="card mb-3 shadow publication-card">
+                <div class="publication-media">
+                    <img src="assets/zeroshotaudioediting.png" width="934" height="734" alt="Unsupervised melody editing above text-guided editing from rock to an arcade soundtrack.">
+                </div>
                 <div class="card-body">
                     <div class="row open-sans-300">
                         <div class="col"><h5 class="card-title">
@@ -248,17 +310,19 @@
                     </div>
                     <h6 class="card-subtitle mb-2 text-muted"><b>Hila Manor</b>, <a href="https://tomer.net.technion.ac.il/" target="_blank" class="text-muted">Tomer Michaeli</a></h6>
                     <p class="card-text">
-                        We presents two methods for zero-shot editing of audio signals using pre-trained diffusion models, for both general audio and music signals.
-                        The first method uses text guidance to modify the signal according to a desired text prompt.
-                        The second method involves discovering semantically meaningful editing directions in the noise space of the diffusion model in an unsupervised manner,
-                        based on our <a href="#GaussianDenoisingPosterior">previous work</a>.
+                        We present two zero-shot audio editing methods using pretrained diffusion models: 
+                        text-guided editing and unsupervised discovery of meaningful editing directions. 
+                        Both apply to general audio and music.
                     </p>
                 </div>
-                <img src="assets/zeroshotaudioediting.png" class="card-img-bottom" style="padding-left: 7rem; padding-right: 7rem;" alt="">
             </div>
 
 
-            <div class="card mb-3 shadow anchor" id="GaussianDenoisingPosterior">
+            <div class="card mb-3 shadow publication-card anchor" id="GaussianDenoisingPosterior">
+                <div class="publication-media">
+                    <img src="assets/GaussianPosteriorDenoising_tiger.gif" width="480" height="307" alt="Animated tiger denoising images with the uncertainty graph below.">
+                    <img src="assets/GaussianPosteriorDenoising_mice.gif" width="360" height="212" alt="Animated microscopy denoising images with the uncertainty graph below.">
+                </div>
                 <div class="card-body">
                     <div class="row open-sans-300">
                         <div class="col"><h5 class="card-title">
@@ -275,24 +339,15 @@
                     </div>
                     <h6 class="card-subtitle mb-2 text-muted"><b>Hila Manor</b>, <a href="https://tomer.net.technion.ac.il/" target="_blank" class="text-muted">Tomer Michaeli</a></h6>
                     <p class="card-text">
-                        We presents a novel method for estimating and visualizing the uncertainty in image denoising tasks, using only a pre-trained denoiser and its derivatives.
-                        We first derive a relation between the higher-order posterior moments and the higher-order derivatives of the posterior mean, which is the output of the denoiser.
-                        Then we use this relation to efficiently compute the principal components of the posterior covariance,
-                        as well as to approximate the full marginal posterior distribution along any 1D direction.
-                        Our method reveals meaningful semantic variations and likelihoods of the possible reconstructions, in a variety of domains and denoiser architectures.
+                        We estimate and visualize denoising uncertainty using only a pretrained denoiser and its derivatives. Our method recovers principal uncertainty directions and approximates posterior distributions along them, revealing meaningful variations and their likelihoods.
                     </p>
-                </div>
-                <div class="row">
-                    <div class="col">
-                        <img src="assets/GaussianPosteriorDenoising_tiger.gif" width="100%" style="border-bottom-left-radius:var(--bs-card-inner-border-radius);" alt="">
-                    </div>
-                    <div class="col">
-                        <img src="assets/GaussianPosteriorDenoising_mice.gif"  width="100%" style="border-bottom-right-radius:var(--bs-card-inner-border-radius);" alt="">
-                    </div>
                 </div>
             </div>
 
-            <div class="card mb-3 shadow">
+            <div class="card mb-3 shadow publication-card">
+                <div class="publication-media">
+                    <img src="assets/meaningfulydiverse.png" width="1174" height="829" alt="Degraded input above five vanilla posterior samples and five meaningfully diverse samples.">
+                </div>
                 <div class="card-body">
                     <div class="row open-sans-300">
                         <div class="col"><h5 class="card-title">
@@ -311,101 +366,80 @@
                         <a href="https://www.linkedin.com/in/yuvalbahat/" target="_blank" class="text-muted">Yuval Bahat</a>,
                         <a href="https://tomer.net.technion.ac.il/" target="_blank" class="text-muted">Tomer Michaeli</a></h6>
                     <p class="card-text">
-                        We observe that current image restoration algorithms do not fully capture the diversity of plausible solutions.
-                        Following that, we initiate the study of meaningful diversity in image restoration.
-                        We explore several post-processing approaches for uncovering semantic diversity in image restoration solutions.
-                        In addition, we propose a method for diversity-guided image generation using diffusion models.
-
-
+                        We show that image restoration methods can miss meaningful variation among plausible solutions. We explore ways to uncover this diversity and introduce a method for diversity-guided generation using diffusion models.
                     </p>
                 </div>
-                <img src="assets/meaningfulydiverse.png" class="card-img-bottom" alt="">
             </div>
 
 
         </div>
     </div>
 
-    <!-- Teaching Section -->
-    <div id="teaching" class="bg-lightgrad section anchor">
-        <div class="subtlecircle sectiondivider faicon">
+    <!-- Other Activities Section -->
+    <section id="other" class="bg-lightgrad section anchor" aria-labelledby="other-title">
+        <div class="subtlecircle sectiondivider faicon" aria-hidden="true">
             <span class="fa-stack">
                 <i class="fa fa-circle fa-stack-2x"></i>
-                <i class="fa fa-pencil fa-stack-1x p-teaching"></i>
+                <i class="fa fa-list-ul fa-stack-1x p-other"></i>
             </span>
         </div>
-        <h5 class="scetion-title text-center p-teaching poppins-medium">Teaching</h5>
+        <h2 id="other-title" class="activities-title text-center p-other poppins-medium">Other Activities</h2>
 
-        <div class="container-md" style="max-width: 1100px;">
-            <!-- add 4 cards in a 2x2 layout for the different courses-->
-            <div class="row">
-                <div class="col-md-6">
-                    <div class="card mb-2 shadow-sm">
-                        <div class="card-body">
-                            <h5 class="card-title open-sans-300">
-                            <a class="text-black" href="https://www.graduate.technion.ac.il/Subjects.Eng/?Sub=045107" target="_blank">
-                                Deep Learning Lab</a></h5>
-                            <p class="card-text">
-                                Students develop a comprehensive understanding of various fields in deep learning through hands-on experimentation.
-                                We explore the basics, CNNs, self-supervised learning, NLP, and diffusion models.
-                            </p>
-                        </div>
-                    </div>
+        <div class="container-md activities-grid" style="max-width: 1100px;">
+            <section class="card shadow-sm awards-card" aria-labelledby="honors-title">
+                <h3 id="honors-title" class="activities-heading">Awards</h3>
+                <div class="awards-preview">
+                <ul id="awards-list" class="activities-list dated-list honors-list">
+                    <li><span class="activity-date">2025, 2026</span><span>Planning and Budgeting Committee Scholarship, Israeli Council for Higher Education.</span></li>
+                    <li><span class="activity-date">2025</span><span>Scholarship in memory of Dvora and Prof. Israel Cederbaum.</span></li>
+                    <li><span class="activity-date">2024</span><span>Rothschild Prize Excellence Award, Rothschild Prizes Symposium &mdash; Mathematics of Imaging and ML Conference.</span></li>
+                    <li><span class="activity-date">2024</span><span>David and Tova Freud and Ruth Brendel Prize for Research Excellence.</span></li>
+                    <li><span class="activity-date">2023</span><span>Gutwirth Excellence Scholarship for MSc Students.</span></li>
+                    <li><span class="activity-date">2022</span><span>Meyer Foundation Excellence Prize.</span></li>
+                    <li><span class="activity-date">2022</span><span>Wilk Award for Distinguished Projects, SIPL, Technion.</span></li>
+                    <li><span class="activity-date">2021</span><span>Electrical and Computer Engineering Dean&rsquo;s Excellence Scholarship.</span></li>
+                    <li><span class="activity-date">2021</span><span>Yeoraz Kasher Award &mdash; first place, Outstanding Student Projects Contest, Technion&rsquo;s Electrical and Computer Engineering Faculty.</span></li>
+                    <li><span class="activity-date">2019</span><span>Apple Excellence Award.</span></li>
+                    <li><span class="activity-date">2017</span><span>Technion Alumni Scholarship.</span></li>
+                </ul>
                 </div>
-                <div class="col-md-6">
-                    <div class="card mb-2 shadow-sm">
-                        <!-- add image on the left -->
-                        <div class="card-body">
-                            <h5 class="card-title open-sans-300">
-                            <a class="text-black" href="https://www.graduate.technion.ac.il/Subjects.Eng/?Sub=045108" target="_blank">
-                                Image Processing Lab</a></h5>
-                            <p class="card-text">
-                                The lab is focused on classical image processing, and provides practical hands-on experience covering a range of concecpts, such as compression, image registration, and total variation techniques.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="card mb-2 shadow-sm">
-                        <!-- add image on the left -->
-                        <div class="card-body">
-                            <div class="row">
-                                <div class="col">
-                                    <h5 class="card-title open-sans-300">
-                                    <a class="text-black" href="https://www.graduate.technion.ac.il/Subjects.Eng/?Sub=46746" target="_blank">Algorithms and Applications in Computer Vision</a></h5>
-                                </div>
-                                <div class="col-auto">
-                                    <a href="https://github.com/HilaManor/ee046746-computer-vision"><i class="fa fa-github fa-lg" aria-hidden="true"></i></a>
-                                </div>
-                            </div>
-                            <p class="card-text">
-                                The course focuses on fundamental problems in computer vision describing practical solutions including state-of-the-art deep learning approaches.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="card mb-3 shadow-sm">
-                        <!-- add image on the left -->
-                        <div class="card-body">
-                            <h5 class="card-title open-sans-300">
-                            <a class="text-black" href="https://www.graduate.technion.ac.il/Subjects.Eng/?Sub=045104" target="_blank">
-                                High-Speed DSL Lab</a></h5>
-                            <p class="card-text">
-                                In the lab we explore signal integrity on transmittion lines in PCBs, by investigating reflections of signals and jitter, both in simulation and on physical boards.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+                <button type="button" class="awards-toggle" aria-expanded="true" aria-controls="awards-list" aria-label="Expand all awards" hidden></button>
+            </section>
+
+            <section class="card shadow-sm" aria-labelledby="service-title">
+                <h3 id="service-title" class="activities-heading">Academic Service</h3>
+                <p class="service-label text-muted">Reviewer</p>
+                <dl class="reviewer-list">
+                    <dt>NeurIPS</dt><dd>2024, 2025</dd>
+                    <dt>ICLR</dt><dd>2025, 2026, 2027</dd>
+                    <dt>ICML</dt><dd>2025</dd>
+                    <dt>CVPR</dt><dd>2026</dd>
+                    <dt>ECCV</dt><dd>2026</dd>
+                    <dt>IEEE TASLP</dt><dd>2026</dd>
+                </dl>
+            </section>
+
+            <section class="card shadow-sm" aria-labelledby="teaching">
+                <h3 id="teaching" class="activities-heading anchor">Teaching</h3>
+                <ul class="activities-list course-list">
+                    <li>
+                        <a href="https://www.graduate.technion.ac.il/Subjects.Eng/?Sub=46746" target="_blank" rel="noopener noreferrer">Algorithms and Applications in Computer Vision</a>
+                        <a href="https://github.com/HilaManor/ee046746-computer-vision" aria-label="Computer Vision course materials on GitHub"><i class="fa fa-github" aria-hidden="true"></i></a>
+                    </li>
+                    <li><a href="https://www.graduate.technion.ac.il/Subjects.Eng/?Sub=045107" target="_blank" rel="noopener noreferrer">Deep Learning Lab</a></li>
+                    <li><a href="https://www.graduate.technion.ac.il/Subjects.Eng/?Sub=045108" target="_blank" rel="noopener noreferrer">Image Processing Lab</a></li>
+                    <li><a href="https://www.graduate.technion.ac.il/Subjects.Eng/?Sub=045104" target="_blank" rel="noopener noreferrer">High-Speed DSL Lab</a></li>
+                </ul>
+            </section>
+
         </div>
-    </div>
+    </section>
 
     <!-- Footer -->
     <div id="footer" class="text-center text-bg-dark bg-dark">
       <div class="container-xl">
 
-		<a class="text-bg-dark" href="https://www.google.com/search?q=Hila+hebrew+name">Why Halo <img src="favicon-16x16.png"/>?</a>
+		<a class="text-bg-dark why-halo" href="https://www.google.com/search?q=Hila+hebrew+name">Why Halo <img src="favicon-16x16.png" alt=""/>?</a>
         <!-- If you use my design, please don't change the references and acknowledgememnts below. -->
         <br>
             Design by <a class="text-white" href="https://hilamanor.github.io/">Hila Manor</a>, 2024
@@ -421,5 +455,7 @@
     </div>
   </div>
 
+<script src="navbar.js"></script>
+<script src="activities.js"></script>
 </body>
 </html>
